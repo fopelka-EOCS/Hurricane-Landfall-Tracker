@@ -1,6 +1,6 @@
 # Source check — ✅ all clear
 
-Checked 2026-12-15 08:56 UTC against https://www.landfalltracker.org
+Checked 2026-12-21 20:26 UTC against https://www.landfalltracker.org
 
 | | Check | Result |
 |---|---|---|
